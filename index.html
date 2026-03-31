@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earls Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Floating Header -->
+        <header class="glass-header">
+            <div class="header-top">
+                <h1 class="brand" data-en="Earls Menu" data-zh="Earls 菜单">Earls Menu</h1>
+                <button id="langToggle" class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-en active">EN</span>
+                    <span class="lang-divider">/</span>
+                    <span class="lang-zh">中</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Category Navigation -->
+        <nav class="category-nav">
+            <ul id="categoryList" class="category-list">
+                <!-- Categories injected by JS -->
+            </ul>
+        </nav>
+
+        <main class="content-area">
+            <section id="menuContainer" class="menu-container">
+                <!-- Drink items injected by JS -->
+            </section>
+            
+            <section id="infoContainer" class="info-container glass-card">
+                <!-- Hours and Info injected by JS -->
+            </section>
+        </main>
+        
+        <footer>
+            <p data-en="Earls Brentwood • Drink Responsibly" data-zh="Earls Brentwood • 适量饮酒">Earls Brentwood • Drink Responsibly</p>
+        </footer>
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
